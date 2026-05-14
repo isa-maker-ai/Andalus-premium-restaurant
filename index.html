@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ANDALUS — Премиальный ресторан в Джалал-Абаде. Турецкая и европейская кухня. Бронирование столов." />
+  <title>ANDALUS — Ресторан в Джалал-Абаде</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">ANDALUS</a>
+
+      <nav class="nav" id="nav">
+        <a href="#hero" class="nav-link" data-i18n="nav_home">Главная</a>
+        <a href="#menu" class="nav-link" data-i18n="nav_menu">Меню</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">О нас</a>
+        <a href="#contacts" class="nav-link" data-i18n="nav_contacts">Контакты</a>
+        <a href="#booking" class="btn btn-nav" data-i18n="nav_book">Забронировать</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="ru">RU</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" data-lang="kg">KG</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-tag" data-i18n="hero_tag">Премиальный ресторан • Джалал-Абад</p>
+      <h1 class="hero-title">ANDALUS</h1>
+      <p class="hero-sub" data-i18n="hero_sub">Турецкая и европейская кухня в центре города</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary" data-i18n="hero_btn_menu">Посмотреть меню</a>
+        <a href="https://wa.me/996700000000" class="btn btn-outline" target="_blank" rel="noopener" data-i18n="hero_btn_wa">Написать в WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">⏰</div>
+        <div>
+          <p class="feature-label" data-i18n="feat_hours_label">Режим работы</p>
+          <p class="feature-value">08:00 – 00:00</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📍</div>
+        <div>
+          <p class="feature-label" data-i18n="feat_addr_label">Адреса филиалов</p>
+          <p class="feature-value" data-i18n="feat_addr_val">3 филиала в Джалал-Абаде</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📞</div>
+        <div>
+          <p class="feature-label" data-i18n="feat_book_label">Бронирование</p>
+          <p class="feature-value" data-i18n="feat_book_val">WhatsApp / звонок</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag" data-i18n="menu_tag">Наше меню</p>
+        <h2 class="section-title" data-i18n="menu_title">Выберите блюдо</h2>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="breakfast" data-i18n="cat_breakfast">Завтраки</button>
+        <button class="tab-btn" data-tab="turkish" data-i18n="cat_turkish">Турецкая кухня</button>
+        <button class="tab-btn" data-tab="european" data-i18n="cat_european">Европейская кухня</button>
+        <button class="tab-btn" data-tab="drinks" data-i18n="cat_drinks">Напитки</button>
+        <button class="tab-btn" data-tab="desserts" data-i18n="cat_desserts">Десерты</button>
+      </div>
+
+      <div class="menu-panels">
+
+        <div class="menu-panel active" id="tab-breakfast">
+          <div class="menu-grid">
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="b1_name">Турецкий завтрак</h3>
+                <p data-i18n="b1_desc">Сыры, оливки, яйца, свежие овощи, мёд, варенье, тосты</p>
+              </div>
+              <span class="menu-price">490 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="b2_name">Менемен</h3>
+                <p data-i18n="b2_desc">Яйца, помидоры, перец, лук — блюдо на сковороде</p>
+              </div>
+              <span class="menu-price">290 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="b3_name">Омлет с сыром</h3>
+                <p data-i18n="b3_desc">Пышный омлет с плавленым сыром и зеленью</p>
+              </div>
+              <span class="menu-price">220 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="b4_name">Панкейки</h3>
+                <p data-i18n="b4_desc">С кленовым сиропом или ягодным джемом</p>
+              </div>
+              <span class="menu-price">260 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="b5_name">Каша овсяная</h3>
+                <p data-i18n="b5_desc">На молоке, с фруктами и орехами</p>
+              </div>
+              <span class="menu-price">180 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="b6_name">Сэндвич с авокадо</h3>
+                <p data-i18n="b6_desc">Тост, авокадо, яйцо пашот, томаты черри</p>
+              </div>
+              <span class="menu-price">320 <small>сом</small></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="tab-turkish">
+          <div class="menu-grid">
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="t1_name">Кебаб адана</h3>
+                <p data-i18n="t1_desc">Острый мясной кебаб на углях, с гарниром из риса</p>
+              </div>
+              <span class="menu-price">490 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="t2_name">Ламаджун</h3>
+                <p data-i18n="t2_desc">Тонкая лепёшка с мясным фаршем и специями</p>
+              </div>
+              <span class="menu-price">280 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="t3_name">Донер кебаб</h3>
+                <p data-i18n="t3_desc">Говядина на лаваше со свежими овощами и соусом</p>
+              </div>
+              <span class="menu-price">350 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="t4_name">Чорба</h3>
+                <p data-i18n="t4_desc">Традиционный турецкий суп из красной чечевицы</p>
+              </div>
+              <span class="menu-price">220 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="t5_name">Шакшука</h3>
+                <p data-i18n="t5_desc">Яйца в томатном соусе с перцем и пряностями</p>
+              </div>
+              <span class="menu-price">310 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="t6_name">Хумус с лепёшкой</h3>
+                <p data-i18n="t6_desc">Нут с тахини, оливковым маслом и паприкой</p>
+              </div>
+              <span class="menu-price">260 <small>сом</small></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="tab-european">
+          <div class="menu-grid">
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="e1_name">Стейк из говядины</h3>
+                <p data-i18n="e1_desc">С картофельным гратеном и соусом из чёрного перца</p>
+              </div>
+              <span class="menu-price">890 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="e2_name">Лосось на гриле</h3>
+                <p data-i18n="e2_desc">С овощами на пару и лимонно-масляным соусом</p>
+              </div>
+              <span class="menu-price">750 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="e3_name">Паста карбонара</h3>
+                <p data-i18n="e3_desc">Спагетти, бекон, пармезан, яичный соус</p>
+              </div>
+              <span class="menu-price">420 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="e4_name">Цезарь с курицей</h3>
+                <p data-i18n="e4_desc">Ромэн, гриль-курица, пармезан, сухарики, соус Цезарь</p>
+              </div>
+              <span class="menu-price">380 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="e5_name">Суп Том Ям</h3>
+                <p data-i18n="e5_desc">Кокосовое молоко, креветки, лемонграсс, грибы</p>
+              </div>
+              <span class="menu-price">450 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="e6_name">Пицца Маргарита</h3>
+                <p data-i18n="e6_desc">Томатный соус, моцарелла, свежий базилик</p>
+              </div>
+              <span class="menu-price">390 <small>сом</small></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="tab-drinks">
+          <div class="menu-grid">
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="d1_name">Турецкий чай</h3>
+                <p data-i18n="d1_desc">Традиционный чёрный чай в стаканчике «тюльпан»</p>
+              </div>
+              <span class="menu-price">80 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="d2_name">Кофе эспрессо</h3>
+                <p data-i18n="d2_desc">Двойной шот свежемолотого кофе</p>
+              </div>
+              <span class="menu-price">120 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="d3_name">Капучино</h3>
+                <p data-i18n="d3_desc">Эспрессо, молочная пенка, корица по желанию</p>
+              </div>
+              <span class="menu-price">160 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="d4_name">Свежевыжатый сок</h3>
+                <p data-i18n="d4_desc">Апельсин, яблоко, морковь или микс</p>
+              </div>
+              <span class="menu-price">200 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="d5_name">Лимонад ANDALUS</h3>
+                <p data-i18n="d5_desc">Лимон, мята, имбирь, газированная вода</p>
+              </div>
+              <span class="menu-price">180 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="d6_name">Айран</h3>
+                <p data-i18n="d6_desc">Традиционный кисломолочный напиток</p>
+              </div>
+              <span class="menu-price">100 <small>сом</small></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="tab-desserts">
+          <div class="menu-grid">
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="ds1_name">Пахлава</h3>
+                <p data-i18n="ds1_desc">Слоёное тесто с орехами в медовом сиропе</p>
+              </div>
+              <span class="menu-price">220 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="ds2_name">Кюнефе</h3>
+                <p data-i18n="ds2_desc">Горячий турецкий десерт с сырной начинкой</p>
+              </div>
+              <span class="menu-price">280 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="ds3_name">Тирамису</h3>
+                <p data-i18n="ds3_desc">Маскарпоне, кофе, бисквит савоярди, какао</p>
+              </div>
+              <span class="menu-price">320 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="ds4_name">Чизкейк</h3>
+                <p data-i18n="ds4_desc">Классический нью-йоркский с ягодным соусом</p>
+              </div>
+              <span class="menu-price">290 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="ds5_name">Шоколадный фондан</h3>
+                <p data-i18n="ds5_desc">Тёплый кекс с жидкой шоколадной серединой</p>
+              </div>
+              <span class="menu-price">310 <small>сом</small></span>
+            </div>
+            <div class="menu-card">
+              <div class="menu-card-info">
+                <h3 data-i18n="ds6_name">Мороженое (3 шарика)</h3>
+                <p data-i18n="ds6_desc">Ваниль, шоколад, клубника на выбор</p>
+              </div>
+              <span class="menu-price">190 <small>сом</small></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="section-tag" data-i18n="about_tag">О нас</p>
+        <h2 class="section-title" data-i18n="about_title">Ресторан ANDALUS</h2>
+        <p data-i18n="about_p1">ANDALUS — это ресторан премиум-класса в центре Джалал-Абада, где турецкая и европейская кухни объединяются в единое меню. Мы работаем с 08:00 до 00:00, принимая гостей на завтрак, обед и ужин.</p>
+        <p data-i18n="about_p2">Наша кухня — это свежие продукты, проверенные рецепты и внимание к каждой детали. Мы создаём пространство, где удобно провести деловую встречу, семейный обед или романтический вечер.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">5+</span>
+            <span class="stat-label" data-i18n="stat_years">лет работы</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label" data-i18n="stat_dishes">блюд в меню</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">08–00</span>
+            <span class="stat-label" data-i18n="stat_hours">часы работы</span>
+          </div>
+        </div>
+        <a href="#booking" class="btn btn-primary" data-i18n="about_btn">Забронировать стол</a>
+      </div>
+      <div class="about-image">
+        <div class="about-img-block">
+          <div class="about-img-inner">
+            <span>ANDALUS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section booking-section" id="booking">
+    <div class="container booking-inner">
+      <p class="section-tag" data-i18n="book_tag">Бронирование</p>
+      <h2 class="section-title" data-i18n="book_title">Забронировать стол</h2>
+      <p class="booking-sub" data-i18n="book_sub">Свяжитесь с нами любым удобным способом — ответим быстро</p>
+      <div class="booking-actions">
+        <a href="https://wa.me/996700000000?text=Хочу%20забронировать%20стол%20в%20ANDALUS" class="btn btn-wa" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.557 4.126 1.533 5.861L0 24l6.318-1.511A11.959 11.959 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.013-1.374l-.36-.214-3.727.893.94-3.635-.235-.374A9.818 9.818 0 1112 21.818z"/></svg>
+          WhatsApp
+        </a>
+        <a href="tel:+996700000000" class="btn btn-outline-dark" data-i18n="book_call">Позвонить</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section class="section contacts-section" id="contacts">
+    <div class="container contacts-grid">
+      <div class="contact-block">
+        <p class="section-tag" data-i18n="cont_tag">Контакты</p>
+        <h2 class="section-title" data-i18n="cont_title">Как нас найти</h2>
+        <div class="contact-list">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <p class="contact-label" data-i18n="cont_addr_label">Адреса филиалов</p>
+              <p class="contact-val" data-i18n="cont_addr_val">1 филиал — пр. Т.Байзакова 141</p>
+              <p class="contact-val" data-i18n="cont_addr_val2">2 филиал — мкр. Спутник, ул. Жени-Жок 30</p>
+              <p class="contact-val" data-i18n="cont_addr_val3">3 филиал — Курортная улица 38</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">⏰</span>
+            <div>
+              <p class="contact-label" data-i18n="cont_hours_label">Режим работы</p>
+              <p class="contact-val">08:00 – 00:00</p>
+              <p class="contact-hint" data-i18n="cont_hours_hint">Ежедневно, без выходных</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <div>
+              <p class="contact-label" data-i18n="cont_phone_label">Телефон / WhatsApp</p>
+              <a href="tel:+996700000000" class="contact-val contact-link">+996 700 000 000</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-block">
+          <p class="social-title" data-i18n="social_title">Мы в соцсетях</p>
+          <div class="social-links">
+            <a href="https://instagram.com/andalus_jalabad" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              Instagram
+            </a>
+            <a href="https://t.me/andalus_jalabad" class="social-link" target="_blank" rel="noopener" aria-label="Telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248l-1.97 9.281c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.94z"/></svg>
+              Telegram
+            </a>
+            <a href="https://wa.me/996700000000" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.557 4.126 1.533 5.861L0 24l6.318-1.511A11.959 11.959 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.013-1.374l-.36-.214-3.727.893.94-3.635-.235-.374A9.818 9.818 0 1112 21.818z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-block">
+        <div class="map-placeholder">
+          <p data-i18n="map_label">Джалал-Абад — 3 филиала</p>
+          <a href="https://maps.google.com/?q=Джалал-Абад+пр+Байзакова+141" class="btn btn-outline-dark" target="_blank" rel="noopener" data-i18n="map_btn">Открыть на карте</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">ANDALUS</div>
+      <p class="footer-copy" data-i18n="footer_copy">© 2025 ANDALUS. Все права защищены.</p>
+      <a href="https://wa.me/996700000000" class="footer-wa" target="_blank" rel="noopener" data-i18n="footer_wa">Написать в WhatsApp</a>
+    </div>
+  </footer>
+
+  <!-- FLOATING WA BUTTON -->
+  <a href="https://wa.me/996700000000?text=Хочу%20забронировать%20стол%20в%20ANDALUS" class="float-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.557 4.126 1.533 5.861L0 24l6.318-1.511A11.959 11.959 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.013-1.374l-.36-.214-3.727.893.94-3.635-.235-.374A9.818 9.818 0 1112 21.818z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
